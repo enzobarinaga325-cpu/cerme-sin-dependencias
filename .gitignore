@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+*.log
+.DS_Store
+.claude/
+# Contiene nombres/teléfonos reales de clientes (historial de pedidos) — no va al repo.
+supabase_migrate_data.sql
