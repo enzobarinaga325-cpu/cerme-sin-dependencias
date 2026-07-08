@@ -10,8 +10,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource/archivo-black": "^5.2.8",
-    "@fontsource/work-sans": "^5.2.8",
     "@supabase/supabase-js": "^2.110.0",
     "lucide-react": "^1.23.0",
     "react": "^19.2.7",

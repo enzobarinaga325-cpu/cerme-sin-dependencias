@@ -1,23 +1,19 @@
 @import "tailwindcss";
-@import "@fontsource/archivo-black/400.css";
-@import "@fontsource/work-sans/400.css";
-@import "@fontsource/work-sans/500.css";
-@import "@fontsource/work-sans/600.css";
-@import "@fontsource/work-sans/700.css";
 
-/* Cerme Delivery — neon magenta + cyan on black */
+/* Cerme Delivery — mismos colores de marca (magenta/cyan/naranja), pero sobre un fondo
+   claro en vez de negro: presentación más simple, sin cambiar la identidad de colores. */
 @theme {
-  --color-night: oklch(0.15 0.02 280);
-  --color-night2: oklch(0.21 0.03 280);
+  --color-night: oklch(1 0 0);
+  --color-night2: oklch(0.97 0.005 280);
   --color-lime: oklch(0.7 0.3 350);
   --color-copper: oklch(0.72 0.2 30);
-  --color-ice: oklch(0.8 0.16 220);
-  --color-frost: oklch(0.98 0.005 280);
+  --color-ice: oklch(0.5 0.16 220);
+  --color-frost: oklch(0.18 0.01 280);
   --color-ink: oklch(0.1 0.02 280);
-  --color-border: oklch(0.32 0.04 280);
-  --color-muted-foreground: oklch(0.72 0.03 280);
-  --font-display: "Archivo Black", system-ui, sans-serif;
-  --font-sans: "Work Sans", system-ui, sans-serif;
+  --color-border: oklch(0.88 0.01 280);
+  --color-muted-foreground: oklch(0.48 0.02 280);
+  --font-display: system-ui, sans-serif;
+  --font-sans: system-ui, sans-serif;
 }
 
 html,
@@ -35,5 +31,5 @@ body {
 
 .font-display {
   font-family: var(--font-display);
-  letter-spacing: 0.01em;
+  font-weight: 700;
 }
